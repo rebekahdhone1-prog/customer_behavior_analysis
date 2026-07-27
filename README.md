@@ -55,7 +55,7 @@ The goal is to transform raw data into actionable insights using Python, SQL, an
 * **PostgreSQL** – Business query analysis
 * **Power BI** – Interactive dashboard creation
 
-## Steps
+## ⚙️ Project Workflow
 
 ### 1. Data Loading & Exploration
 
@@ -93,10 +93,6 @@ The dashboard provides an interactive overview of customer demographics, purchas
 
 ![Customer Behavior Dashboard](customer_behavior.png)
 
-The Power BI dashboard provides an interactive overview of customer demographics, purchasing behavior, subscription trends, product performance, and revenue analysis.
-
-![Customer Shopping Dashboard](customer_dashboard.png)
-
 **Key Highlights:**
 
 * Total Customers: 3.9K
@@ -127,6 +123,15 @@ The Power BI dashboard provides an interactive overview of customer demographics
 * Optimize discount strategies to balance revenue and profitability
 * Promote top-rated and high-performing products
 * Focus marketing efforts on high-revenue customer segments
+## 💼 Business Impact
+
+This analysis helps businesses:
+
+- Improve customer segmentation
+- Optimize marketing strategies
+- Increase customer retention
+- Enhance product recommendations
+- Support data-driven decision-making
 
 ## How to Run
 

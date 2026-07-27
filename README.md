@@ -89,6 +89,10 @@ Performed business-focused queries to extract insights:
 An interactive Power BI dashboard was developed to visualize key metrics and trends.
 ## 📷 Dashboard Preview
 
+The dashboard provides an interactive overview of customer demographics, purchasing behavior, subscription trends, product categories, and revenue analysis.
+
+![Customer Behavior Dashboard](customer_behavior.png)
+
 The Power BI dashboard provides an interactive overview of customer demographics, purchasing behavior, subscription trends, product performance, and revenue analysis.
 
 ![Customer Shopping Dashboard](customer_dashboard.png)

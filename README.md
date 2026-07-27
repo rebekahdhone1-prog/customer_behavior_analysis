@@ -1,10 +1,42 @@
-# Customer Shopping Behavior Analysis
+# 🛒 Customer Shopping Behavior Analysis using Python, SQL & Power BI
+
+## 📊 Project Snapshot
+
+**Domain:** Retail Analytics
+
+**Objective:** Analyze customer shopping behavior to identify purchasing patterns, customer segments, product preferences, and revenue-driving factors for data-driven business decisions.
+
+**Tools Used:**
+- Python
+- PostgreSQL
+- Power BI
+- Pandas
+- NumPy
+
+**Techniques:**
+- Data Cleaning
+- Feature Engineering
+- Exploratory Data Analysis
+- SQL Business Analysis
+- Dashboard Development
+
+**Outcome:**
+Developed an interactive Power BI dashboard and generated business insights on customer demographics, spending behavior, subscription trends, and product preferences.
 
 ## Overview
 
 This project analyzes customer shopping behavior using transactional data to uncover insights into spending patterns, customer segmentation, product preferences, and subscription trends.
 
 The goal is to transform raw data into actionable insights using Python, SQL, and Power BI, enabling data-driven business decision-making.
+
+## 📈 Key Highlights
+
+- ✔ Analyzed 3,900 customer transactions
+- ✔ Processed 18 customer and transaction features
+- ✔ Built an interactive Power BI dashboard
+- ✔ Wrote SQL queries to answer business questions
+- ✔ Performed customer segmentation
+- ✔ Generated actionable business recommendations
 
 ## Dataset
 
@@ -55,6 +87,11 @@ Performed business-focused queries to extract insights:
 ## Dashboard
 
 An interactive Power BI dashboard was developed to visualize key metrics and trends.
+## 📷 Dashboard Preview
+
+The Power BI dashboard provides an interactive overview of customer demographics, purchasing behavior, subscription trends, product performance, and revenue analysis.
+
+![Customer Shopping Dashboard](customer_dashboard.png)
 
 **Key Highlights:**
 
@@ -91,10 +128,9 @@ An interactive Power BI dashboard was developed to visualize key metrics and tre
 
 1. Clone the repository
 
-   ```
-[   git clone ](https://github.com/rebekahdhone1-prog/customer_behavior_analysis)
-   ```
-
+```bash
+git clone https://github.com/rebekahdhone1-prog/customer_behavior_analysis
+```
 2. Run Python Notebook
 
    * Open '.ipynb' file in Jupyter Notebook
@@ -114,4 +150,10 @@ An interactive Power BI dashboard was developed to visualize key metrics and tre
 ## Conclusion
 
 This project demonstrates an end-to-end data analytics workflow, combining data cleaning, SQL-based analysis, and visualization to deliver actionable business insights. It highlights strong analytical thinking and the ability to translate data into strategic recommendations.
+
+## 👩‍💻 Author
+
+**Rebekah Dhone**
+
+🔗 GitHub: https://github.com/rebekahdhone1-prog
 

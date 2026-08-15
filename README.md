@@ -49,9 +49,9 @@ The goal is to transform raw data into actionable insights using Python, SQL, an
 
 ## Tools & Technologies
 
-* **Python (Pandas) – Data cleaning and preprocessing
-* **PostgreSQL – SQL-based business analysis
-* **Power BI – Interactive dashboard creation
+* Python (Pandas) – Data cleaning and preprocessing
+* PostgreSQL – SQL-based business analysis
+* Power BI – Interactive dashboard creation
 
 ## ⚙️ Project Workflow
 

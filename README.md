@@ -11,7 +11,6 @@
 - PostgreSQL
 - Power BI
 - Pandas
-- NumPy
 
 **Techniques:**
 - Data Cleaning
@@ -50,10 +49,9 @@ The goal is to transform raw data into actionable insights using Python, SQL, an
 
 ## Tools & Technologies
 
-* **Python (Pandas, NumPy)** – Data cleaning and preprocessing
-* **Matplotlib / Seaborn** – Exploratory Data Analysis (EDA)
-* **PostgreSQL** – Business query analysis
-* **Power BI** – Interactive dashboard creation
+* **Python (Pandas) – Data cleaning and preprocessing
+* **PostgreSQL – SQL-based business analysis
+* **Power BI – Interactive dashboard creation
 
 ## ⚙️ Project Workflow
 
